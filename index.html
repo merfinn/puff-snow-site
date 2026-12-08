@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puff Snow: Learn to Snowboard</title>
+<meta name="description" content="Puff Snow teaches kids real snowboarding skills with cuddly plush Puffs: 10 picture-first lessons, 5 snowy mountains, helmets, goggles and boards to choose. For iPhone, iPad, Apple TV and Apple Watch.">
+<meta property="og:title" content="Puff Snow: Learn to Snowboard">
+<meta property="og:description" content="Teach your Puff to snowboard, from standing up to a full 360. No ads, no tracking.">
+<meta property="og:image" content="https://merfinn.github.io/puff-snow-site/images/og.jpg">
+<link rel="icon" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#eef6fd; --panel:#ffffff; --line:#cfe1f2; --fg:#172c48; --dim:#4f6480; --coral:#c9452b; --blue:#2f6fc0; --mint:#2f7d5b; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#121b29; --panel:#1b2738; --line:#2c3d55; --fg:#eef4fb; --dim:#b6c5d8; --coral:#ff8a70; --blue:#8fb0ff; --mint:#7fd197; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:600 18px/1.55 Nunito,ui-rounded,system-ui,sans-serif; }
+  img { max-width:100%; display:block; }
+  .hero img { width:100%; aspect-ratio:3840/1646; object-fit:cover; }
+  main { max-width:1120px; margin:auto; padding:32px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px)); display:grid; gap:48px; }
+  .intro { display:flex; gap:22px; align-items:center; }
+  .intro img { width:112px; height:112px; border-radius:26px; flex:none; box-shadow:0 8px 20px #0002; }
+  h1 { font:900 clamp(36px,6vw,58px)/1.05 Nunito,sans-serif; margin:0 0 8px; color:var(--blue); }
+  h2 { font:900 30px/1.2 Nunito,sans-serif; margin:0 0 14px; text-wrap:balance; }
+  p { margin:0; max-width:66ch; }
+  .lead { color:var(--dim); font-size:21px; }
+  .cta { display:inline-block; margin:18px 12px 0 0; padding:14px 24px; border-radius:16px; background:var(--coral); color:#fff; font-weight:900; text-decoration:none; }
+  .cta.alt { background:var(--panel); color:var(--coral); border:2px solid var(--coral); }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; }
+  .shots img { border-radius:18px; border:1px solid var(--line); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:22px; min-width:0; }
+  .card h3 { margin:0 0 8px; font:900 21px Nunito,sans-serif; }
+  .card p { color:var(--dim); font-size:16px; }
+  .tv { border-radius:20px; overflow:hidden; border:1px solid var(--line); }
+  .safe { background:var(--panel); border:2px solid var(--mint); border-radius:20px; padding:22px; }
+  .safe h2 { color:var(--mint); }
+  .safe ul { margin:8px 0 0; padding-left:22px; color:var(--dim); }
+  footer { border-top:1px solid var(--line); padding-top:18px; color:var(--dim); font-size:15px; display:flex; flex-wrap:wrap; gap:8px 20px; }
+  a { color:var(--coral); }
+  @media (max-width:560px) { .intro { flex-direction:column; align-items:flex-start; } }
+</style>
+</head>
+<body>
+<div class="hero"><img src="images/header.jpg" alt="Rexy the purple dino flies over a snow kicker on a snowboard while Bunbun and Pandy cheer on the slope"></div>
+<main>
+  <section class="intro">
+    <img src="images/icon.png" alt="Puff Snow app icon: Rexy in a snowboard helmet and scarf">
+    <div>
+      <h1>Puff Snow</h1>
+      <p class="lead">Teach your Puff to snowboard! From standing up for the very first time to landing a full 360, kids learn real snowboarding skills through playful, picture-first lessons.</p>
+      <a class="cta" href="https://apps.apple.com/app/id6844710423">Get it on the App Store</a>
+      <a class="cta alt" href="https://gist.github.com/merfinn/6407503489b5caf8e3c6180c69be19d2">Help &amp; support</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Learn, dress up, ride</h2>
+    <div class="shots">
+      <img src="images/shot1.jpg" alt="Rexy grabs the board in mid-air over the Puff Peak kicker">
+      <img src="images/shot2.jpg" alt="The coach says Hold to bend while a big picture button waits for the child">
+      <img src="images/shot3.jpg" alt="The Snow Lodge: choose a Puff and its board, helmet, goggles and jacket">
+      <img src="images/shot4.jpg" alt="The Snow School map with ten lessons and their stars">
+      <img src="images/shot5.jpg" alt="Five snowy mountains to conquer">
+      <img src="images/shot6.jpg" alt="Snow School complete: 10 skills learned, 30 of 30 stars">
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="grid">
+      <div class="card"><h3>Snow School</h3><p>Ten lessons in real snowboard-school order: stand up, glide, stop, turns, ollie, jump, box slide, grab, 180 and 360.</p></div>
+      <div class="card"><h3>One move at a time</h3><p>The big button shows a picture: tap, hold, let go, swipe or steer. The snow waits for your child, so nobody fails for being slow.</p></div>
+      <div class="card"><h3>The Snow Lodge</h3><p>Eleven cuddly Puffs. Pick a board, a helmet, goggles and a jacket for each one.</p></div>
+      <div class="card"><h3>The Summits</h3><p>Five mountains with harder and harder courses, 15 summit stars and a golden board.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>iPhone, iPad, Apple TV and Apple Watch</h2>
+    <p class="lead" style="margin-bottom:16px">One purchase plays everywhere. On Apple TV, play with the Siri Remote or a game controller.</p>
+    <div class="tv"><img src="images/tv.jpg" alt="Puff Snow on Apple TV: Rexy in the air on Puff Peak with the remote hints"></div>
+    <p class="lead" style="margin:22px 0 12px">On Apple Watch, lessons and mini challenges, steered with the Digital Crown.</p>
+    <div class="tv"><img src="images/watch.jpg" alt="Puff Snow on Apple Watch: the lesson list, a ride and a challenge"></div>
+  </section>
+
+  <section class="safe">
+    <h2>Made for little riders, and for parents</h2>
+    <ul>
+      <li>No tracking of any kind: no advertising identifier, no analytics, no third-party SDKs.</li>
+      <li>No ads and no in-app purchases. One price, everything included.</li>
+      <li>No account needed and no data collected. Plays offline.</li>
+      <li>Picture-first, colour-blind friendly, calm mode, and separate switches for music, sounds and vibration.</li>
+      <li>A game, not a lesson on snow: real snowboarding needs a helmet, a grown-up and an instructor.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Merve Kavaklioglu</span>
+    <a href="https://gist.github.com/merfinn/6ca037f6375679612197b01fd8055ccb">Privacy policy</a>
+    <a href="https://gist.github.com/merfinn/6407503489b5caf8e3c6180c69be19d2">Support</a>
+  </footer>
+</main>
+</body>
+</html>
